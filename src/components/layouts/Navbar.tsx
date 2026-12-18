@@ -59,8 +59,8 @@ export default function Navbar() {
 			: 'text-red-600 font-medium text-lg items-center hover:text-red-600';
 
 	return (
-		<header className="fixed top-0 bg-gray-950 w-full shadow-lg backdrop-blur-md px-3 md:px-6 py-2">
-			<div className="flex items-center justify-between h-22 w-full px-3 md:px-6">
+		<header className="fixed top-0 z-50 bg-transparent w-full shadow-lg backdrop-blur-md px-3 md:px-6 py-2 border-b-2 border-white/10">
+			<div className="flex items-center justify-between h-22 py-2 w-full px-3 md:px-6">
 				<NavLink
 					to="/"
 					onClick={scrollToTop}
